@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Card Verification</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="search-card">
+    <header class="search-header">
+      <div class="brand-logo">
+        <span class="logo-mark">TÜV</span>
+      </div>
+      <h1>Verify Card / Certificate</h1>
+      <p>Enter Card ID to verify</p>
+    </header>
+    <form id="searchForm" class="search-form">
+      <input type="text" id="cardIdInput" placeholder="e.g. 1288" required autocomplete="off" />
+      <button type="submit">Verify</button>
+    </form>
+    <p id="errorMsg" class="error"></p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
